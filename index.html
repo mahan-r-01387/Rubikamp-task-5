@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142c37">
+<title>نگهبان جزیره</title>
+<link rel="stylesheet" href="fast.css">
+<link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<main id="world" aria-label="محیط سه‌بعدی جزیره"></main>
+<div id="hud">
+ <section class="panel top">
+  <small class="eyebrow">چرخه بقا</small><h2 id="phase">روز ۱</h2>
+  <div class="bar"><i id="timebar"></i></div><b id="timer"></b>
+ </section>
+ <section class="panel stats" aria-label="موجودی">
+  <small class="eyebrow">موجودی</small>
+  <div class="gold"><span>◆ زرد</span><b id="gold">۰</b></div>
+  <div class="blue"><span>◆ آبی</span><b id="blue">۰</b></div>
+  <div><span>امتیاز</span><b id="score">۰</b></div>
+ </section>
+ <section class="panel mission">
+  <small class="eyebrow">هدف بقا</small>
+  <strong id="quota"></strong><div id="mission"></div><span id="rate"></span>
+ </section>
+ <div id="ringlabel"></div><div id="aim">+</div><div id="prompt"></div>
+ <div class="keys">WASD حرکت · Space پرش · Shift دویدن · E ارتقا · Esc توقف</div>
+</div>
+<div id="screen">
+ <article>
+  <div class="brand"><span class="mark">◆</span><small id="tag">نسخه سبک · آفلاین</small></div>
+  <h1 id="title">نگهبان جزیره</h1>
+  <p id="desc">کریستال‌های زرد را برای روشن نگه داشتن فانوس ذخیره کن. شب‌ها کریستال آبی پیدا کن و در حلقه سبز ارتقا بگیر.</p>
+  <div class="settings"><label for="quality">کیفیت تصویر</label>
+  <select id="quality"><option value="low">سبک</option><option value="mid">متوسط</option><option value="high">بالا</option></select></div>
+  <div id="actions"><button id="start">شروع بازی</button></div>
+  <p id="error" role="alert"></p>
+ </article>
+</div>
+<script src="three.min.js"></script><script src="fast.js"></script>
+</body>
+</html>
